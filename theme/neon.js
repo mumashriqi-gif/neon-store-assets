@@ -51,7 +51,7 @@ function init(){
  if(isHome)buildHome(logo,navLinks);
 }
 
-var A="https://cdn.jsdelivr.net/gh/mumashriqi-gif/neon-store-assets@main/img/";
+var A=((document.currentScript&&document.currentScript.src)||"https://cdn.jsdelivr.net/gh/mumashriqi-gif/neon-store-assets@main/theme/neon.js").replace(/theme\/neon\.js.*$/,"img2/");
 var L={watch:"/category/streaming",subs:"/category/general",all:"/products"};
 var D={
 hero:[{t1:"نيون وفّر لك",t2:"اللي تحبه بأقوى سعر",d:"نتفلكس، أمازون برايم، IPTV وكل اشتراكات المشاهدة بضمان كامل المدة وتسليم من دقيقة.",b:"تسوّق الحين",u:L.watch,c:"#1d5d9b",img:"hero-wolf.webp",ch:["نتفلكس|15 ر.س","IPTV|4K","برايم|-48%"]},
@@ -76,7 +76,7 @@ function buildHome(logo,navLinks){
  var secs=[].slice.call(box.children).filter(function(s){return s.tagName==="SECTION"});
  var home=E('<div class="nxhome"></div>');box.parentNode.insertBefore(home,box);
  H.classList.add("nx-home");
- var wolf=A+"wolf.webp",rv=[];
+ var wolf=A+"wolf.svg",rv=[];
  var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");$$(".cnt",e.target).forEach(count);io.unobserve(e.target)}})},{threshold:.08}):null;
  function add(el){home.appendChild(el);el.classList.add("nxrv");rv.push(el);if(io)io.observe(el);else el.classList.add("in")}
  function hdr(t,extra){return'<div class="nxfh"><div><h2>'+esc(t)+'</h2></div><div class="nxnavs">'+(extra||'')+'<button data-d="1" aria-label="السابق">›</button><button data-d="-1" aria-label="التالي">‹</button></div></div>'}

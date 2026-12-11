@@ -52,15 +52,15 @@ function init(){
 }
 
 var A=((document.currentScript&&document.currentScript.src)||"https://cdn.jsdelivr.net/gh/mumashriqi-gif/neon-store-assets@main/theme/neon.js").replace(/theme\/neon\.js.*$/,"img2/");
-var L={watch:"/category/streaming",subs:"/category/general",all:"/products"};
+var L={watch:"/category/streaming",subs:"/category/general",games:"/category/games",all:"/products"};
 var D={
 hero:[{t1:"نيون وفّر لك",t2:"اللي تحبه بأقوى سعر",d:"نتفلكس، أمازون برايم، IPTV وكل اشتراكات المشاهدة بضمان كامل المدة وتسليم من دقيقة.",b:"تسوّق الحين",u:L.watch,c:"#1d5d9b",img:"hero-wolf.webp",ch:["نتفلكس|15 ر.س","IPTV|4K","برايم|-48%"]},
-{t1:"عالم الألعاب",t2:"كله عند نيون",d:"بلايستيشن بلس، شدات ببجي، فيبكس فورتنايت وجواهر فري فاير، شحن مباشر لحسابك.",b:"شوف الأقسام",u:L.all,c:"#2a4fb8",img:"hero-pad.webp",ch:["PS Plus|إضافي","شدات|ببجي","فيبكس|فورتنايت"]},
+{t1:"عالم الألعاب",t2:"كله عند نيون",d:"اطلب أي لعبة تبغاها على حساب خاص: بلايستيشن، إكس بوكس وPC. الطلب مجاني، ونتواصل معك على الواتساب ونعطيك السعر.",b:"اطلب لعبتك",u:L.games,c:"#2a4fb8",img:"hero-pad.webp",ch:["PS Plus|إضافي","شدات|ببجي","فيبكس|فورتنايت"]},
 {t1:"أدوات الذكاء الاصطناعي",t2:"على إيميلك الخاص",d:"جيمناي خاص يبدأ من 8.99 ر.س، وكانفا برو للسنة كاملة بـ 14.99 ر.س بس.",b:"اشترك الحين",u:L.subs,c:"#147a8a",img:"hero-ai.webp",ch:["جيمناي|خاص","كانفا برو|14.99","شات جي بي تي|"]}],
-promos:[{t:"خيارك الأول\nللمشاهدة!",g:"نتفلكس، برايم، IPTV",img:"promo1.webp",u:L.watch,c1:"#ffb84d",c2:"#e0661f"},{t:"نيون ستور\nاختيارك الأذكى",g:"ضمان كامل المدة",img:"promo2.webp",u:L.all,c1:"#1b5c96",c2:"#0b1f38"},{t:"كل ألعابك\nوشحناتك هنا!",g:"بلايستيشن وعملات الألعاب",img:"promo3.webp",u:L.all,c1:"#ff5d74",c2:"#9c1b3f"}],
-cats:[{n:"اشتراكات المشاهدة",img:"cat-watch.webp",u:L.watch,c1:"#1d4f8c",c2:"#0a1a33"},{n:"بلايستيشن والألعاب",img:"cat-games.webp",u:L.all,c1:"#3a3fb0",c2:"#0b0f33"},{n:"الذكاء الاصطناعي والتصميم",img:"cat-ai.webp",u:L.subs,c1:"#137a78",c2:"#06221f"},{n:"منتجات أخرى",img:"cat-other.webp",u:L.subs,c1:"#6d3fc2",c2:"#1a0b33"},{n:"كل المنتجات",u:L.all}],
+promos:[{t:"خيارك الأول\nللمشاهدة!",g:"نتفلكس، برايم، IPTV",img:"promo1.webp",u:L.watch,c1:"#ffb84d",c2:"#e0661f"},{t:"نيون ستور\nاختيارك الأذكى",g:"ضمان كامل المدة",img:"promo2.webp",u:L.all,c1:"#1b5c96",c2:"#0b1f38"},{t:"كل ألعابك\nعلى حساب خاص!",g:"بلايستيشن، إكس بوكس، PC",img:"promo3.webp",u:L.games,c1:"#ff5d74",c2:"#9c1b3f"}],
+cats:[{n:"اشتراكات المشاهدة",img:"cat-watch.webp",u:L.watch,c1:"#1d4f8c",c2:"#0a1a33"},{n:"الألعاب",img:"cat-games.webp",u:L.games,c1:"#3a3fb0",c2:"#0b0f33"},{n:"الذكاء الاصطناعي والتصميم",img:"cat-ai.webp",u:L.subs,c1:"#137a78",c2:"#06221f"},{n:"منتجات أخرى",img:"cat-other.webp",u:L.subs,c1:"#6d3fc2",c2:"#1a0b33"},{n:"كل المنتجات",u:L.all}],
 worT:"استمتع بعالم نيون، حيث المتجر الأقوى",worS:"اختر عالمك وشوف كل منتجاته",
-worlds:[["نتفلكس وبرايم",L.watch],["عالم IPTV",L.watch],["عالم بلايستيشن",L.all],["عملات الألعاب",L.all],["الذكاء الاصطناعي",L.subs],["التصميم والمونتاج",L.subs],["اشتراكات التطبيقات",L.subs],["يوزرات مميزة",L.all],["كل المنتجات",L.all]],
+worlds:[["نتفلكس وبرايم",L.watch,1],["عالم IPTV",L.watch,2],["عالم الألعاب",L.games,3],["الذكاء الاصطناعي",L.subs,5],["التصميم والمونتاج",L.subs,6],["اشتراكات التطبيقات",L.subs,7],["يوزرات مميزة",L.all,8],["كل المنتجات",L.all,9]],
 stT:"« نيون ستور مو مجرد متجر »",stS:"أرقام نفتخر فيها ونلتزم فيها مع كل طلب",
 stats:[["bolt",1,"دقيقة","أسرع تسليم","وأقصى مدة 12 ساعة"],["shield",100,"%","ضمان كامل المدة","على كل الباقات"],["clock",7,"أيام","تذكير قبل الانتهاء","برسالة واتساب"],["star",5,"/5","تقييم العملاء","من المشترين الموثقين"]],
 revT:"قالوا عن نيون ستور",
@@ -118,7 +118,7 @@ function buildHome(logo,navLinks){
    else if(tries++<60)setTimeout(wait,250);else{s.classList.remove("nx-done");fs.remove()}})()});
  /* 5 worlds */
  var ws=E('<section class="nxw nxworlds"><div class="nxwh"><img src="'+wolf+'" alt=""><h2>'+esc(D.worT)+'</h2><p>'+esc(D.worS)+'</p></div><div class="nxwg"></div></section>');
- D.worlds.forEach(function(w,i){$(".nxwg",ws).appendChild(E('<a class="nxworld" href="'+w[1]+'"><span class="o"></span><span class="i"><img src="'+A+'w'+(i+1)+'.webp" alt="" loading="lazy"></span><img class="crest" src="'+wolf+'" alt=""><span class="lab">'+esc(w[0])+'</span></a>'))});
+ D.worlds.forEach(function(w,i){$(".nxwg",ws).appendChild(E('<a class="nxworld" href="'+w[1]+'"><span class="o"></span><span class="i"><img src="'+A+'w'+w[2]+'.webp" alt="" loading="lazy"></span><img class="crest" src="'+wolf+'" alt=""><span class="lab">'+esc(w[0])+'</span></a>'))});
  add(ws);
  /* 6 stats */
  var st=E('<section class="nxstats"><div class="nxw"><h2>'+esc(D.stT)+'</h2><p>'+esc(D.stS)+'</p><div class="nxsg3"></div></div></section>');

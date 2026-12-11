@@ -89,8 +89,8 @@ function buildHome(logo,navLinks){
  banners.forEach(function(m){sl.appendChild(E((m.href?'<a href="'+esc(m.href)+'"':'<div')+' class="nxslide nxbn1"><img src="'+esc(m.src)+'" alt=""></'+(m.href?'a':'div')+'>'))});
  var n=sl.children.length,dots=$(".nxdots",hero),cur=0,tm;
  function mark(){$$("button",dots).forEach(function(b,j){b.classList.toggle("on",j===cur)})}
- function go(i){cur=(i+n)%n;sl.children[cur].scrollIntoView({behavior:"smooth",block:"nearest",inline:"start"});mark()}
- function auto(){clearInterval(tm);tm=setInterval(function(){if(!document.hidden)go(cur+1)},5000)}
+ function go(i){cur=(i+n)%n;var rtl=getComputedStyle(sl).direction==="rtl";sl.scrollTo({left:(rtl?-1:1)*cur*sl.clientWidth,behavior:"smooth"});mark()}
+ function auto(){clearInterval(tm);tm=setInterval(function(){var r=hero.getBoundingClientRect();if(!document.hidden&&r.bottom>0&&r.top<innerHeight)go(cur+1)},5000)}
  for(var k=0;k<n;k++)(function(k){var b=document.createElement("button");b.setAttribute("aria-label",k+1);b.onclick=function(){go(k);auto()};dots.appendChild(b)})(k);
  $(".nxarr.p",hero).onclick=function(){go(cur-1);auto()};$(".nxarr.n",hero).onclick=function(){go(cur+1);auto()};
  sl.addEventListener("scroll",function(){var i=Math.round(Math.abs(sl.scrollLeft)/sl.clientWidth);if(i!==cur){cur=i;mark()}},{passive:true});

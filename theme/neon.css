@@ -269,3 +269,5 @@ main h1,main h2{color:#fff}
 .nxbn1{aspect-ratio:auto!important;height:clamp(300px,34vw,580px);min-height:0}
 .nxbn1 img{object-fit:cover}
 @media(max-width:760px){.nxslide.nxs{height:auto}.nxsa{height:250px}.nxphoto{width:240px}.nxring{width:230px}.nxbn1{height:auto!important;aspect-ratio:16/9!important}}
+.nxpromos.nxreal{grid-template-columns:repeat(2,minmax(0,1fr))}
+.nxslides{scroll-snap-type:x mandatory}

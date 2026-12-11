@@ -105,7 +105,7 @@ function buildHome(logo,navLinks){
  D.cats.forEach(function(c){cs.firstChild.appendChild(E('<a class="nxcir" href="'+c.u+'"'+(c.c1?' style="--c1:'+c.c1+';--c2:'+c.c2+'"':'')+'><div class="nxdisc"><img class="crest" src="'+wolf+'" alt="">'+(c.img?'<img class="ph" src="'+A+c.img+'" alt="" loading="lazy">':'<span class="ic">'+I.grid+'</span>')+'</div><b>'+esc(c.n)+'</b></a>'))});
  add(cs);
  /* the store's own links (kept) */
- secs.forEach(function(s){var links=$$("a.group",s).filter(function(a){return $("img",a)});if(!$("h2",s)&&links.length&&!s.classList.contains("nx-done")){var p2=E('<section class="nxw nxpromos nxreal"></section>');links.forEach(function(a){var im=$("img",a);p2.appendChild(E('<a class="nxpromo" href="'+esc(a.getAttribute("href"))+'"><img src="'+esc(im.currentSrc||im.src)+'" alt=""><h3>'+esc(a.textContent.replace(/\s+/g," ").trim())+'</h3></a>'))});add(p2);s.classList.add("nx-done")}});
+ secs.forEach(function(s){var links=$$("a.group",s).filter(function(a){return $("img",a)});if(!$("h2",s)&&links.length)s.classList.add("nx-done")});
  /* 4 product shelves (the store's real products) */
  var first=true;
  secs.forEach(function(s){if(!$(".products-lazy-container",s))return;

@@ -256,3 +256,16 @@ main h1,main h2{color:#fff}
 }
 @media(hover:none){.nxworld:hover .i,.nxft:hover,.nxsbtn:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.nxring,.nxworld .o,.nxphoto,.nxchip,.nxwa{animation:none!important}}
+
+/* v2: sharper, aligned hero */
+.nxslide.nxs{min-height:0;height:clamp(460px,34vw,580px);aspect-ratio:auto}
+.nxsg{max-width:1280px;margin:0 auto;padding-inline:max(3vw,16px);gap:3vw}
+.nxsa{min-height:0;height:100%}
+.nxphoto{height:auto;width:min(100%,460px);max-height:92%;aspect-ratio:1;object-fit:contain}
+.nxring{width:min(80%,440px)}
+.nxst h2{font-size:clamp(30px,3.6vw,56px)}
+.nxst p{font-size:clamp(15px,1.25vw,18px)}
+.nxchip{display:none}
+.nxbn1{aspect-ratio:auto!important;height:clamp(300px,34vw,580px);min-height:0}
+.nxbn1 img{object-fit:cover}
+@media(max-width:760px){.nxslide.nxs{height:auto}.nxsa{height:250px}.nxphoto{width:240px}.nxring{width:230px}.nxbn1{height:auto!important;aspect-ratio:16/9!important}}
